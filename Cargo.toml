@@ -1,0 +1,16 @@
+[package]
+name = "rustcanvas-share-file"
+version = "0.1.0"
+edition = "2021"
+description = "Share a file through the system share sheet (UIActivityViewController and Android ACTION_SEND) from rustcanvas apps"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/trmquang93/rustcanvas-share-file"
+readme = "README.md"
+keywords = ["rustcanvas", "plugin", "share", "file"]
+categories = ["gui"]
+# Keep the Swift and Kotlin halves in the crate: `rustcanvas plugin add <crate>` reads rustcanvas-plugin.toml from the published package.
+include = ["src/**", "tests/**", "rustcanvas-plugin.toml", "/README.md", "/CHANGELOG.md", "/Package.swift", "ios/**", "android/build.gradle.kts", "android/settings.gradle.kts", "android/gradle.properties", "android/gradlew", "android/gradlew.bat", "android/gradle/**", "android/src/**", "Cargo.toml", "/LICENSE-MIT", "/LICENSE-APACHE"]
+
+[dependencies]
+rustcanvas = "0.2"
+serde_json = "1"

@@ -1,0 +1,10 @@
+/target
+/Cargo.lock
+.DS_Store
+/.build
+/.swiftpm
+Package.resolved
+/android/.gradle
+/android/build
+/android/local.properties
+/android/.kotlin
